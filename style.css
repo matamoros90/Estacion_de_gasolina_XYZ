@@ -1,0 +1,73 @@
+/* style.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  height: 100vh;
+  background-image: url('5823589.jpg'); /* Cambia esto por cualquier imagen colocar el nombre corto*/
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Capa oscura difuminada encima del fondo */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(5px); /* Intencidad del Difuminado */
+  background-color: rgba(0, 0, 0, 0.3); /* Oscurece ligeramente */
+  z-index: 0;
+}
+
+/* Contenedor principal centrado */
+.container {/*Centra todo lo que esta en el Body o mas bien si tiene un Contenedor*/
+  position: relative;
+  z-index: 1;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 25px; /* Area del marco central*/
+  border-radius: 15px; /*esquinas redondeadas*/
+  box-shadow: 0 0 15px rgba(0, 255, 123, 0.5); /*Borde Iluminado*/
+  text-align: center; /*Centrar el cuadro*/
+  max-width: 400px; /*Ancho del marco central*/
+  width: 90%;
+}
+
+h1 {
+  margin-bottom: 15%; /*Marquen del boton*/
+}
+
+label, select, input, button { /*Config del boton o caracteristicas*/
+  display: block; /*Tipo Bloque*/
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #d1d1d1; /*Bordes de color*/
+}
+
+button { /*Config del boton o caracteristicas*/
+  background-color: #00ff04; /*Color del Boton*/
+  color: rgb(0, 0, 0); /*Color del Texto*/
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+/*Trancición del Color al pasar el boton*/
+button:hover {
+  background-color: #ff4b4b;
+}
+/*Config del resultado*/
+#resultado {
+  margin-top: 25px;
+  font-weight: bolder;
+  color: #000000;
+}

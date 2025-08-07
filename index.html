@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estación de Gasolina XYZ</title>
+  <link rel="stylesheet" href="style.css"> <!---hace el llamado a la hoja de estilos.css-->
+</head>
+<body> <!--Se vincula con el body de css fondo y funcionalidad-->
+  <div class="container"> <!--Se vincula con el container en css para hacer los cambios-->
+    <h1>Estación de Gasolina XYZ</h1>
+
+    <label for="clave">Tipo de gasolina:</label>
+    <select id="clave">
+      <option value="A">Magna - $7.00</option>
+      <option value="B">Premium - $7.50</option>
+      <option value="C">Diésel - $5.00</option>
+    </select>
+
+    <label for="litros">Litros a consumir:</label>
+    <input type="number" id="litros" min="1" required>
+
+    <button onclick="calcularTotal()">Calcular total</button>
+
+    <h2 id="resultado"></h2>
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
